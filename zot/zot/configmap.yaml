@@ -14,10 +14,6 @@ data:
             "path": "/secret/htpasswd"
           }
         },
-        "tls": {
-          "cert": "/etc/zot/certs/tls.crt",
-          "key": "/etc/zot/certs/tls.key"
-        },
         "accessControl": {
           "repositories": {
             "**": {
