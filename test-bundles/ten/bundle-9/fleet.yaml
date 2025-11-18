@@ -2,3 +2,6 @@
 defaultNamespace: default
 helm:
   chart: ./chart
+  values:
+    # This value will be merged with the chart's values.yaml
+    bundleNumber: 9
