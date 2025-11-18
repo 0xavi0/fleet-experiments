@@ -1,0 +1,4 @@
+# This bundle deploys a simple Helm chart.
+defaultNamespace: default
+helm:
+  chart: ./chart
