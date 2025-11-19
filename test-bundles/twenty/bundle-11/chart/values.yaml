@@ -1,0 +1,2 @@
+# Default values for simple-configmap-11
+configValue: "This is the value for bundle 11"

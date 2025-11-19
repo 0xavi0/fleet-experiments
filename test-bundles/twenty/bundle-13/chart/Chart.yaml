@@ -1,0 +1,5 @@
+apiVersion: v2
+name: simple-configmap-13
+description: A simple chart that deploys a ConfigMap for bundle 13.
+version: 0.1.0
+appVersion: "1.0"
