@@ -1,0 +1,4 @@
+apiVersion: v2
+name: chart-7
+description: A Helm chart for folder 7
+version: 0.1.0
